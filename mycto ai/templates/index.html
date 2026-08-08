@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card center-card">
+    <h2>Get Started</h2>
+    <p>
+        Use this tool to convert complex Dynatrace / technical error messages into
+        simple, user-friendly language for MyCTO tickets.
+    </p>
+    <button class="primary-btn" onclick="window.location.href='{{ url_for('mycto') }}'">
+        Go to MyCTO Form
+    </button>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Select Your English Level</h1>
+<form method="post">
+    <input type="radio" name="level" value="fluent"> Fluent<br>
+    <input type="radio" name="level" value="intermediate"> Intermediate<br>
+    <input type="radio" name="level" value="basic"> Basic<br>
+    <input type="radio" name="level" value="beginner"> Beginner<br>
+    <button type="submit">Continue</button>
+</form>
+{% endblock %}

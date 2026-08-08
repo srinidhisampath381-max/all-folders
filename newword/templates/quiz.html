@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Quiz Time!</h1>
+<form method="post">
+    {% for question in questions %}
+    <div>
+        <p>{{ question.question }}</p>
+        {% for option in question.options %}
+        <input type="radio" name="answer_{{ loop.index }}" value="{{ option }}"> {{ option }}<br>
+        {% endfor %}
+    </div>
+    {% endfor %}
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}

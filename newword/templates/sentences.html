@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Relevant Sentences</h1>
+<ul>
+    {% for sentence in sentences %}
+    <li>{{ sentence }}</li>
+    {% endfor %}
+</ul>
+<a href="{{ url_for('quiz') }}" class="btn">Take Quiz</a>
+{% endblock %}

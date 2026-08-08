@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>MyCTO AI Helper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1>MyCTO AI Helper</h1>
+        <p class="subtitle">Explain Dynatrace / technical errors in simple language for end users</p>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>Powered by Hugging Face & Flask</p>
+    </footer>
+</body>
+</html>

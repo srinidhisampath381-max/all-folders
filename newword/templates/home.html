@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Learning with Nidhi</h1>
+<img src="{{ url_for('static', filename='images/your_image.jpg') }}" alt="Learning Image">
+<a href="{{ url_for('age') }}" class="btn">Start Practice</a>
+{% endblock %}

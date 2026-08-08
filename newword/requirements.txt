@@ -1,0 +1,4 @@
+Flask
+transformers
+torch  # Required for Hugging Face models
+numpy  # Required for numerical operations

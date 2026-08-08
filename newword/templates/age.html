@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>How old are you?</h1>
+<form method="post">
+    <input type="radio" name="age" value="over 18"> Over 18<br>
+    <input type="radio" name="age" value="13-17"> 13-17<br>
+    <input type="radio" name="age" value="8-12"> 8-12<br>
+    <button type="submit">Continue</button>
+</form>
+{% endblock %}

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Vocabulary Builder - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Word of the Day</h1>
+    <p><strong>Word:</strong> {{ word }}</p>
+    <p><strong>Definition:</strong> {{ definition }}</p>
+    <p><strong>Example:</strong> {{ example }}</p>
+    <p><strong>Phonetic:</strong> {{ phonetic }}</p>
+    <a href="/quiz">Take Quiz</a>
+</body>
+</html>

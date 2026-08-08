@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>AI-Generated User-Friendly Description</h2>
+
+    {% if ticket_title %}
+        <p><strong>Ticket Title:</strong> {{ ticket_title }}</p>
+    {% endif %}
+
+    {% if impact_scope %}
+        <p><strong>Impact Scope:</strong> {{ impact_scope }}</p>
+    {% endif %}
+
+    {% if start_time or end_time %}
+        <p>
+            <strong>Time Window:</strong>
+            {% if start_time %} From {{ start_time }} {% endif %}
+            {% if end_time %} to {{ end_time }} {% endif %}
+        </p>
+    {% endif %}
+
+    <div class="result-section">
+        <h3>Original Technical Description</h3>
+        <pre class="code-block">{{ technical_description }}</pre>
+    </div>
+
+    <div class="result-section">
+        <h3>Simplified Explanation for MyCTO</h3>
+        <div class="simplified-text">
+            <p>{{ simplified_description }}</p>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button class="secondary-btn" onclick="window.location.href='{{ url_for('mycto') }}'">
+            Back to MyCTO Form
+        </button>
+        <button class="primary-btn" onclick="window.location.href='{{ url_for('index') }}'">
+            Go to Home
+        </button>
+    </div>
+</div>
+{% endblock %}

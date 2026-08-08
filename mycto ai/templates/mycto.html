@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>MyCTO Incident Details</h2>
+    <p>Paste the technical error or Dynatrace message below and let AI simplify it.</p>
+
+    <form action="{{ url_for('process') }}" method="POST" onsubmit="showLoading()">
+        <div class="form-group">
+            <label for="ticket_title">Incident / Ticket Title (optional)</label>
+            <input type="text" id="ticket_title" name="ticket_title" placeholder="e.g. Payment portal outage" />
+        </div>
+
+        <div class="form-group">
+            <label for="impact_scope">Impact Scope (optional)</label>
+            <input type="text" id="impact_scope" name="impact_scope"
+                   placeholder="e.g. All users in EU region cannot log in" />
+        </div>
+
+        <div class="form-inline">
+            <div class="form-group">
+                <label for="start_time">Start Time (optional)</label>
+                <input type="text" id="start_time" name="start_time" placeholder="e.g. 2025-12-04 10:30 IST" />
+            </div>
+            <div class="form-group">
+                <label for="end_time">Expected End Time (optional)</label>
+                <input type="text" id="end_time" name="end_time" placeholder="e.g. 2025-12-04 11:30 IST" />
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="technical_description">
+                Technical Error / Dynatrace Message
+                <span class="required">*</span>
+            </label>
+            <textarea id="technical_description" name="technical_description" rows="8"
+                      placeholder="Paste stack trace, Dynatrace error, or technical logs here..."
+                      required></textarea>
+        </div>
+
+        <div class="actions">
+            <!-- This acts as the 'Use AI' button -->
+            <button type="submit" class="primary-btn">
+                Use AI
+            </button>
+            <span id="loading-indicator" class="loading-indicator" style="display:none;">
+                Processing with AI...
+            </span>
+        </div>
+    </form>
+</div>
+{% endblock %}
